@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Lr2S</string>
+    <string name="text_name" />
+    <string name="text_name1">Имя:</string>
+    <string name="age">Возраст:</string>
+    <string name="specialisation">Специализация:</string>
+    <string name="photo">Фото</string>
+    <string name="projects">Проекты</string>
+    <string name="achievements">Достижения</string>
+    <string name="about_me" />
+</resources>
